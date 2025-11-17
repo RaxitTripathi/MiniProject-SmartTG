@@ -3,7 +3,7 @@ import requests
 from django.http import JsonResponse
 from django.views.decorators.http import require_GET
 
-OPENWEATHER_API_KEY = "3750d03a007595862ecce434e5ecb768"
+OPENWEATHER_API_KEY = "Api_Key"
 
 @require_GET
 def get_weather(request):
